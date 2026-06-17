@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perla Pilates Studio | İçindeki Pilates Prensesini Keşfet</title>
+    <link rel="icon" type="image/jpeg" href="3.png">
+    
+    <!-- Zarif ve Modern Fontlar -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- PERLA PİLATES ESTETİK RENK PALETİ --- */
+        :root {
+            --perla-pink: #DDA7A5;       /* Postlarındaki soft gül kurusu / pudra */
+            --perla-light-pink: #FDF6F5; /* Çok uçuk pembe arka plan */
+            --bg-creamy: #FCFBF9;        /* Sıcak krem */
+            --text-dark: #3A3534;        /* Koyu antrasit/kahve */
+            --text-muted: #8A817C;       /* Yumuşak gri */
+            --transition: all 0.4s ease;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            background-color: var(--bg-creamy); 
+            color: var(--text-dark); 
+            line-height: 1.7; 
+        }
+        
+        h1, h2, h3, h4 { 
+            font-family: 'Playfair Display', serif; 
+            font-weight: 500; 
+            color: var(--text-dark);
+        }
+
+        /* HEADER */
+        header { 
+            position: fixed; 
+            top: 0; 
+            width: 100%; 
+            background-color: rgba(252, 251, 249, 0.95); 
+            backdrop-filter: blur(10px); 
+            z-index: 1000; 
+            padding: 15px 0; 
+            border-bottom: 1px solid rgba(221, 167, 165, 0.2);
+        }
+        
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        .nav-inner { display: flex; justify-content: space-between; align-items: center; }
+        
+        .logo { 
+            text-decoration: none; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center;
+        }
+        .logo-main {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            color: var(--perla-pink);
+            letter-spacing: 3px;
+            line-height: 1.1;
+        }
+        .logo-sub {
+            font-family: 'Poppins', sans-serif;
+            font-size: 10px;
+            letter-spacing: 4px;
+            color: var(--text-muted);
+            text-transform: uppercase;
+        }
+        
+        .nav-links { display: flex; list-style: none; gap: 30px; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--text-dark); font-size: 13px; font-weight: 400; letter-spacing: 1px; transition: var(--transition); text-transform: uppercase; }
+        .nav-links a:hover { color: var(--perla-pink); }
+        
+        .btn-pink { 
+            background-color: var(--perla-pink); 
+            color: #fff !important; 
+            padding: 10px 25px; 
+            border-radius: 30px; 
+            transition: var(--transition);
+        }
+        .btn-pink:hover { background-color: var(--text-dark); }
+
+        /* HERO BÖLÜMÜ (Gerçek Stüdyo Fotoğrafı ile) */
+        .hero { 
+            padding-top: 140px;
+            padding-bottom: 80px;
+            background-color: var(--perla-light-pink);
+            display: flex; 
+            align-items: center; 
+        }
+        
+        .hero-inner {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .hero-text { flex: 1; }
+        .hero-text h1 { font-size: 3.5rem; line-height: 1.2; margin-bottom: 20px; color: var(--text-dark); }
+        .hero-text h1 span { color: var(--perla-pink); font-style: italic; }
+        .hero-text p { font-size: 1.1rem; margin-bottom: 35px; color: var(--text-muted); font-weight: 300; }
+        
+        .hero-img-box { flex: 1; position: relative; }
+        .hero-img-box img { 
+            width: 100%; 
+            border-radius: 12px; 
+            box-shadow: 0 20px 40px rgba(221, 167, 165, 0.2); 
+            display: block;
+        }
+
+        /* STÜDYO BİLGİ & VIBE */
+        .vibe-section { padding: 100px 0; background-color: var(--bg-creamy); text-align: center;}
+        .section-title { font-size: 2.8rem; margin-bottom: 15px; }
+        .section-subtitle { font-family: 'Poppins', sans-serif; font-size: 12px; letter-spacing: 3px; color: var(--perla-pink); text-transform: uppercase; margin-bottom: 50px; display: block; }
+
+        .vibe-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; margin-top: 40px; }
+        .vibe-card { 
+            background-color: #fff; 
+            padding: 50px 30px; 
+            border-radius: 12px; 
+            transition: var(--transition); 
+            border: 1px solid rgba(221, 167, 165, 0.15);
+        }
+        .vibe-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(221, 167, 165, 0.15); }
+        .vibe-card h3 { font-size: 1.5rem; margin-bottom: 15px; color: var(--perla-pink); }
+        .vibe-card p { color: var(--text-muted); font-size: 0.95rem; }
+
+        /* MİNİ HATIRLATMA */
+        .rules-section { padding: 80px 0; background-color: var(--perla-pink); color: #fff; }
+        .rules-container { display: flex; align-items: center; gap: 50px; }
+        .rules-text { flex: 1; }
+        .rules-text h2 { color: #fff; font-size: 2.5rem; margin-bottom: 30px; }
+        
+        .rule-list { list-style: none; }
+        .rule-list li { 
+            position: relative; 
+            padding-left: 30px; 
+            margin-bottom: 20px; 
+            font-size: 1.05rem; 
+            font-weight: 300;
+        }
+        .rule-list li::before { 
+            content: "🌸"; 
+            position: absolute; 
+            left: 0; 
+            top: 2px; 
+            font-size: 1.2rem; 
+        }
+
+        .rules-img { flex: 1; text-align: center; }
+        .rules-img img { width: 100%; max-width: 400px; border-radius: 12px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+
+        /* İLETİŞİM */
+        .contact { padding: 100px 0; background-color: var(--perla-light-pink); text-align: center; }
+        .contact-box { max-width: 600px; margin: 0 auto; background: #fff; padding: 50px; border-radius: 12px; border: 1px solid rgba(221, 167, 165, 0.3); }
+        .contact-box h2 { font-size: 2rem; margin-bottom: 20px; color: var(--text-dark);}
+        .contact-box p { color: var(--text-muted); margin-bottom: 30px; }
+
+        /* FOOTER */
+        footer { background-color: var(--text-dark); color: #fff; padding: 40px 0; text-align: center; }
+        .footer-logo { font-family: 'Playfair Display', serif; font-size: 24px; color: var(--perla-pink); letter-spacing: 3px; text-decoration: none;}
+        footer p { margin-top: 20px; font-size: 12px; opacity: 0.5; font-family: 'Poppins', sans-serif;}
+
+        @media (max-width: 768px) {
+            .hero-inner, .rules-container { flex-direction: column; text-align: center; }
+            .nav-links { display: none; }
+            .rule-list li { text-align: left; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-inner">
+            <a href="#" class="logo">
+                <span class="logo-main">PERLA</span>
+                <span class="logo-sub">Pilates Studio</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#hakkimizda">Stüdyomuz</a></li>
+                <li><a href="#kurallar">Mini Hatırlatmalar</a></li>
+                <li><a href="#iletisim" class="btn-pink">Randevu Al</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-inner">
+            <div class="hero-text">
+                <h1>İçindeki <span>Pilates Prensesini</span> Keşfet</h1>
+                <p>Perla Pilates'in sıcak, estetik ve butik ortamında sadece bedeninizi değil, ruhunuzu da dinlendirin. Size özel hazırlanan reformer pilates dersleriyle tanışın.</p>
+                <a href="#iletisim" class="btn-pink" style="display: inline-block; padding: 14px 35px;">Ücretsiz Deneme Dersi</a>
+            </div>
+            <div class="hero-img-box">
+                <!-- 1. FOTOĞRAF (Geniş açı stüdyo fotoğrafı) -->
+                <img src="2.png" alt="Perla Pilates Stüdyo İçi">
+            </div>
+        </div>
+    </section>
+
+    <section id="hakkimizda" class="vibe-section">
+        <div class="container">
+            <span class="section-subtitle">Perla Deneyimi</span>
+            <h2 class="section-title">Kendinize Ayırdığınız En Güzel Vakit</h2>
+            
+            <div class="vibe-grid">
+                <div class="vibe-card">
+                    <h3>Kişiselleştirilmiş Eğitim</h3>
+                    <p>Bedeninizin ihtiyaçlarına ve hedeflerinize uygun olarak hazırlanan, uzman eğitmenler eşliğindeki birebir veya düet seanslar.</p>
+                </div>
+                <div class="vibe-card">
+                    <h3>Estetik ve Huzur</h3>
+                    <p>Sadece spor yapacağınız bir yer değil; günün stresini atacağınız, ahşap ve doğal renklerin hakim olduğu huzurlu bir butik stüdyo.</p>
+                </div>
+                <div class="vibe-card">
+                    <h3>Fiziksel Dönüşüm</h3>
+                    <p>Reformer pilates ile daha güçlü bir core bölgesi, kusursuz bir postür ve esnek bir bedene kavuşmanın en zarif yolu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kurallar" class="rules-section">
+        <div class="container rules-container">
+            <div class="rules-img">
+                <!-- 2. FOTOĞRAF (Alet detayı olan sanatsal fotoğraf) -->
+                <img src="1.png" alt="Pilates Detay">
+            </div>
+            <div class="rules-text">
+                <h2>Mini Hatırlatmalar 🤍</h2>
+                <p style="margin-bottom: 25px; font-weight: 300; opacity: 0.9;">Stüdyomuzdaki düzeni ve kaliteyi koruyabilmemiz adına sizlerden ricamızdır:</p>
+                <ul class="rule-list">
+                    <li>Derste saçlar toplu olmalı ve hijyen açısından <strong>havlu ile</strong> gelmeliyiz.</li>
+                    <li>Aynı gün iptallerde ve habersiz katılım sağlanmadığında ders yapıldı sayılır.</li>
+                    <li>Acil durumlarda verilen <strong>2 telafi dersi</strong> aynı hafta içerisinde yapılmalıdır.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="iletisim" class="contact">
+        <div class="container">
+            <div class="contact-box">
+                <h2>Bize Katılın</h2>
+                <p>Gelin, Perla Pilates ailesine katılın. Ücretsiz deneme dersi randevusu oluşturmak ve detaylı bilgi almak için bizimle iletişime geçebilirsiniz.</p>
+                <a href="https://www.instagram.com/perlapilatestudio/" target="_blank" class="btn-pink" style="text-decoration: none; display: inline-block;">Instagram'dan Bize Yazın</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <a href="#" class="footer-logo">PERLA</a>
+            <p>&copy; 2026 Perla Pilates Studio. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
